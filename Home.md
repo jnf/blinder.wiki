@@ -1,3 +1,3 @@
 Welcome to the blinder wiki!
 
-[[GitHub Oauth]]
+[[GitHub_Oauth]]
