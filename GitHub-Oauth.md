@@ -1,5 +1,3 @@
-## GitHub Oauth
-
 ### Setup
 
 #### Getting Keys
