@@ -11,9 +11,9 @@ This provides you with the `secret` and `client_id` needed to execute an Oauth r
 
 2. Next, under Developer Applications, click the `Register new application` button and fill it out this way:
 
-    * Application name: `blinder` (or whatever you want to call it)
-    * Homepage url: `http://localhost:5000` (assuming you're using foreman, change the port if you're using a different port)
-    * Authorization callback url: `http://localhost:5000` (or whatever port)
+      * Application name: `blinder` (or whatever you want to call it)
+      * Homepage url: `http://localhost:5000` (assuming you're using foreman, change the port if you're using a different port)
+      * Authorization callback url: `http://localhost:5000` (or whatever port)
 
 3. Save the Client ID and Client Secret that are on the next page into your `.env` file as follows:
 
