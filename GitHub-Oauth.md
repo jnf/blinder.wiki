@@ -15,12 +15,12 @@ This provides you with the `secret` and `client_id` needed to execute an Oauth r
     * Homepage url: `http://localhost:5000` (assuming you're using foreman, change the port if you're using a different port)
     * Authorization callback url: `http://localhost:5000` (or whatever port)
 
-    Register application.
+      Register application.
 
 3. Save the Client ID and Client Secret that are on the next page into your `.env` file as follows:
 
-      GITHUB_KEY=<YOUR CLIENT ID>
-      GITHUB_SECRET=<YOUR SECRET>
+        GITHUB_KEY=<YOUR CLIENT ID>
+        GITHUB_SECRET=<YOUR SECRET>
 
 4. Get your github id at [http://caius.github.io/github_id/](http://caius.github.io/github_id/) 
 
