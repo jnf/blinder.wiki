@@ -22,6 +22,6 @@ This provides you with the `secret` and `client_id` needed to execute an Oauth r
 4. Get your github id at [http://caius.github.io/github_id/](http://caius.github.io/github_id/) 
 
 5. Create a new user in `rails console` like this:
-    - `User.create uid: '<GITHUB_ID>', role: 'admin', provier:'github'`
+    - `User.create uid: '<GITHUB_ID>', role: 'admin', provider:'github'`
 
 6. (re)start foreman and you should be able to authenticate to your local app with github oauth as a blinder admin when you visit a URL that requires authorization like `http://localhost:5000/control/events`.
